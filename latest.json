@@ -1,14 +1,14 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://gh-proxy.com/https://github.com/coconutbobo/NetworkRadio/releases/download/v1.3/NetworkRadio-v1.3-release.apk",
+  "versionCode": 5,
+  "versionName": "1.3.1",
+  "apkUrl": "https://gh-proxy.com/https://github.com/coconutbobo/NetworkRadio/releases/download/v1.3.1/NetworkRadio-v1.3.1-release.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/coconutbobo/NetworkRadio/releases/download/v1.3/NetworkRadio-v1.3-release.apk",
-    "https://gh-proxy.org/https://github.com/coconutbobo/NetworkRadio/releases/download/v1.3/NetworkRadio-v1.3-release.apk",
-    "https://github.com/coconutbobo/NetworkRadio/releases/download/v1.3/NetworkRadio-v1.3-release.apk"
+    "https://gh-proxy.com/https://github.com/coconutbobo/NetworkRadio/releases/download/v1.3.1/NetworkRadio-v1.3.1-release.apk",
+    "https://gh-proxy.org/https://github.com/coconutbobo/NetworkRadio/releases/download/v1.3.1/NetworkRadio-v1.3.1-release.apk",
+    "https://github.com/coconutbobo/NetworkRadio/releases/download/v1.3.1/NetworkRadio-v1.3.1-release.apk"
   ],
-  "sha256": "158bef8ecda05991523fcb0c17f1a9595033f3f1a439e336430165aceb2cc183",
-  "sizeBytes": 25401936,
-  "changelog": "1. 优化更新下载：多线路自动切换，解决下载失败/网络异常\n2. 应用图标更换为复古收音机\n3. 修复点击电台无法播放的问题",
+  "sha256": "84851d41c6482bff6e2114093296a4d824336f2ccd2148ae68c1da09702efe17",
+  "sizeBytes": 25401932,
+  "changelog": "1. 修复更新下载失败（网络异常）问题，支持多线路自动切换\n2. 修复下载失败后「重新下载」按钮无效的问题\n3. 应用图标更换为复古收音机，修复点击电台无法播放",
   "publishedAt": "2026-12-30"
 }
